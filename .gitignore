@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (uv / venv)
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Training artifacts & Logs
+train/
+logs/
+events.out.tfevents.*
+
+# Intermediate checkpoints (Keep final model in models/ if tracking with Git LFS or committing directly)
+# Uncomment the line below if you do NOT want to track model zip files in git:
+# *.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
